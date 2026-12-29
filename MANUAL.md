@@ -2,6 +2,9 @@
 
 **Author:** Dr. Abdelhalim Khaled — Plant Ecophysiology, University of Concepción
 
+## Citation
+
+Elazab A (2026). Genetic Advance Analyzer (v1.5.5). https://github.com/elazabemah-commits/GeneticAdvanceAnalyzer
 
 ## 1. What the app does
 
