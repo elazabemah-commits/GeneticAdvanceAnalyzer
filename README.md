@@ -2,6 +2,10 @@
 
 **Author:** Dr. Abdelhalim Khaled — Plant Ecophysiology, University of Concepción
 
+## Citation
+
+Elazab A (2026). Genetic Advance Analyzer (v1.5.5). https://github.com/elazabemah-commits/GeneticAdvanceAnalyzer
+
 Genetic Advance Analyzer quantifies genetic progress over time: it regresses crop traits on their
 release/evaluation year, reports realized annual gain (slope, SE, 95% CI), and computes the standard
 phenotypic genetic advance GA = k × h² × SDp. Yearly-means mode is the default for replicated
@@ -35,7 +39,7 @@ For each selected trait, the app reports:
 - **Stale-settings guard.** Changing the Y mode, selection intensity k, global h², selected traits or the YEARS column after a run flags “re-run before exporting”; export warns and lets you abort.
 - **Failed runs clear results.** Invalid years, invalid h², missing selections or nothing computable wipes the previous table.
 - **Friendlier exports.** Readable column names (`Slope SE`, `95% CI lower`, …) plus an `Analysis_settings` sheet (source, years column, mode, k, h² values, Bonferroni, date/time, version) in the Excel export.
-- **Validated figure controls** (width/height/DPI/font/point > 0, columns ≥ 1) with clear errors, and saving a figure applies current controls first.
+- **Validated figure controls** (width/height/DPI/font/point > 0, decimals ≥ 1) with clear errors, and saving a figure applies current controls first.
 - **Residual diagnostics window**: residuals vs fitted and vs year, Jarque-Bera-style normality warning, outlier flags (|studentized residual| > 3), and a linear-vs-quadratic F test that warns when a linear year trend may be inadequate.
 
 ## Modes
