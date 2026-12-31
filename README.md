@@ -4,7 +4,7 @@
 
 ## Citation
 
-Elazab A (2026). Genetic Advance Analyzer (v1.5.5). https://github.com/elazabemah-commits/GeneticAdvanceAnalyzer
+Elazab, A. (2026). Genetic Advance Analyzer (Version 1.5.5) [Computer software]. GitHub. https://github.com/elazabemah-commits/GeneticAdvanceAnalyzer
 
 Genetic Advance Analyzer quantifies genetic progress over time: it regresses crop traits on their
 release/evaluation year, reports realized annual gain (slope, SE, 95% CI), and computes the standard
